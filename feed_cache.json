@@ -1,0 +1,62 @@
+{
+    "https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd95c/": {
+        "fingerprint": "2f5b827718070c33395828f9378f122f",
+        "raw_data": {
+            "h1_title": "АКПП GA8F22AW BMW 2 Gran Tourer 2016",
+            "brand": "BMW",
+            "price_raw": "74999",
+            "oldprice_raw": "",
+            "currency": "RUB",
+            "images": [
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_928.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_929.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_930.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_931.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_932.jpg"
+            ],
+            "specs": {
+                "Марка": "BMW",
+                "Модель": "2 Gran Tourer",
+                "Кузов": "F46",
+                "Двигатель": "B47C20A",
+                "Год": "2016",
+                "Номер по производителю": "24005A2A714",
+                "Производитель": "BMW",
+                "Пробег": "110154 км"
+            },
+            "available": true,
+            "category_name": "АКПП",
+            "category_usp": "",
+            "description_usp": "Контрактная АКПП GA8F22AW для BMW 2 Gran Tourer 2016 F46 B47C20A",
+            "sales_notes": "Пробег 110154 км, аукционный лист из Японии",
+            "custom_labels": [
+                "Контрактный",
+                "BMW",
+                "АКПП",
+                "Б/У"
+            ],
+            "variations": [
+                {
+                    "title": "АКПП GA8F22AW BMW 2 Gran Tourer 2016",
+                    "description": "Контрактная АКПП GA8F22AW для BMW 2 Gran Tourer 2016 F46 B47C20A. Пробег 110154 км, аукционный лист из Японии. Гарантия, доставка по РФ."
+                },
+                {
+                    "title": "АКПП GA8F22AW BMW 2 Gran Tourer 2016",
+                    "description": "Оригинальная АКПП GA8F22AW с пробегом 110154 км. Подходит на BMW 2 Gran Tourer 2016 F46 B47C20A. Есть аукционный лист."
+                },
+                {
+                    "title": "АКПП GA8F22AW BMW 2 Gran Tourer 2016",
+                    "description": "Контрактная АКПП GA8F22AW для BMW 2 Gran Tourer 2016. Двигатель B47C20A, кузов F46. Пробег 110154 км, аукционный лист."
+                },
+                {
+                    "title": "АКПП GA8F22AW BMW 2 Gran Tourer 2016",
+                    "description": "АКПП GA8F22AW от BMW 2 Gran Tourer 2016. Оригинальный пробег 110154 км. В наличии в Москве. Гарантия."
+                }
+            ],
+            "ai_templates": {},
+            "selectors": {},
+            "semantic_pattern": "Контрактная {category_name} {brand} {specs[Модель]} {specs[Год]} {specs[Кузов]} {specs[Двигатель]}"
+        },
+        "last_seen": "2026-05-04T01:12:02.535940"
+    }
+}

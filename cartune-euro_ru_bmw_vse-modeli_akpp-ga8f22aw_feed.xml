@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-05-04 01:12">
+  <shop>
+    <name>cartune-euro.ru</name>
+    <company>cartune-euro.ru</company>
+    <url>https://cartune-euro.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1390220861">АКПП GA8F22AW для BMW</category>
+    </categories>
+    <offers>
+      <offer id="103499228191025226310306685850297836421" available="true" type="vendor.model">
+        <name>АКПП GA8F22AW BMW 2 Gran Tourer 2016 c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd95c/</url>
+        <price>74999.00</price>
+        <oldprice>82498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1390220861</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_928.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_929.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_930.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_931.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_932.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>GA8F22AW 2 Gran Tourer 2016</model>
+        <description>Контрактная АКПП GA8F22AW для BMW 2 Gran Tourer 2016 F46 B47C20A. Пробег 110154 км, аукционный лист из Японии. Гарантия, доставка по РФ.</description>
+        <sales_notes>Пробег 110154 км, аукционный лист из Японии</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F46</param>
+        <param name="Двигатель">B47C20A</param>
+        <param name="Год">2016</param>
+        <param name="Номер по производителю">24005A2A714</param>
+        <param name="Пробег">110154 км</param>
+      </offer>
+      <offer id="317007776236954412649937824624345315690" available="true" type="vendor.model">
+        <name>АКПП GA8F22AW BMW 2 Gran Tourer 2016 с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd95c/</url>
+        <price>74999.00</price>
+        <oldprice>82498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1390220861</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_928.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_929.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_930.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_931.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_932.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>GA8F22AW 2 Gran Tourer 2016</model>
+        <description>Оригинальная АКПП GA8F22AW с пробегом 110154 км. Подходит на BMW 2 Gran Tourer 2016 F46 B47C20A. Есть аукционный лист.</description>
+        <sales_notes>Пробег 110154 км, аукционный лист из Японии</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F46</param>
+        <param name="Двигатель">B47C20A</param>
+        <param name="Год">2016</param>
+        <param name="Номер по производителю">24005A2A714</param>
+        <param name="Пробег">110154 км</param>
+      </offer>
+      <offer id="212133066501185850430005164807091725590" available="true" type="vendor.model">
+        <name>АКПП GA8F22AW BMW 2 Gran Tourer 2016 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd95c/</url>
+        <price>74999.00</price>
+        <oldprice>82498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1390220861</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_928.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_929.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_930.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_931.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_932.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>GA8F22AW 2 Gran Tourer 2016</model>
+        <description>Контрактная АКПП GA8F22AW для BMW 2 Gran Tourer 2016. Двигатель B47C20A, кузов F46. Пробег 110154 км, аукционный лист.</description>
+        <sales_notes>Пробег 110154 км, аукционный лист из Японии</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F46</param>
+        <param name="Двигатель">B47C20A</param>
+        <param name="Год">2016</param>
+        <param name="Номер по производителю">24005A2A714</param>
+        <param name="Пробег">110154 км</param>
+      </offer>
+      <offer id="197073702828678968028291120698497191975" available="true" type="vendor.model">
+        <name>АКПП GA8F22AW BMW 2 Gran Tourer 2016 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd95c/</url>
+        <price>74999.00</price>
+        <oldprice>82498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1390220861</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_928.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_929.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_930.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_931.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_932.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>GA8F22AW 2 Gran Tourer 2016</model>
+        <description>АКПП GA8F22AW от BMW 2 Gran Tourer 2016. Оригинальный пробег 110154 км. В наличии в Москве. Гарантия.</description>
+        <sales_notes>Пробег 110154 км, аукционный лист из Японии</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F46</param>
+        <param name="Двигатель">B47C20A</param>
+        <param name="Год">2016</param>
+        <param name="Номер по производителю">24005A2A714</param>
+        <param name="Пробег">110154 км</param>
+      </offer>
+    </offers>
+    <collections>
+      <collection id="1390220861">
+        <url>https://cartune-euro.ru/bmw/vse-modeli/akpp-ga8f22aw/</url>
+        <name>АКПП GA8F22AW для BMW</name>
+        <description>Автоматические коробки передач GA8F22AW для всех моделей BMW</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_928.jpg</picture>
+      </collection>
+      <collection id="col_103499228191025226310306685850297836421">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd95c/</url>
+        <name>АКПП GA8F22AW BMW 2 Gran Tourer 2016 c доставкой</name>
+        <description>Контрактная АКПП GA8F22AW для BMW 2 Gran Tourer 2016 F46 B47C20A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_928.jpg</picture>
+      </collection>
+      <collection id="col_317007776236954412649937824624345315690">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd95c/</url>
+        <name>АКПП GA8F22AW BMW 2 Gran Tourer 2016 с гарантией</name>
+        <description>Оригинальная АКПП GA8F22AW с пробегом 110154 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_928.jpg</picture>
+      </collection>
+      <collection id="col_212133066501185850430005164807091725590">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd95c/</url>
+        <name>АКПП GA8F22AW BMW 2 Gran Tourer 2016 заказать</name>
+        <description>Контрактная АКПП GA8F22AW для BMW 2 Gran Tourer 2016.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_928.jpg</picture>
+      </collection>
+      <collection id="col_197073702828678968028291120698497191975">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd95c/</url>
+        <name>АКПП GA8F22AW BMW 2 Gran Tourer 2016 купить</name>
+        <description>АКПП GA8F22AW от BMW 2 Gran Tourer 2016. Оригинальный пробег 110154 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/94/0009_94_928.jpg</picture>
+      </collection>
+    </collections>
+  </shop>
+</yml_catalog>
